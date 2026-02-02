@@ -1,0 +1,17 @@
+{
+  "name": "sample-peoject2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server",
+    "start": "node server "
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodeman": "^1.1.2",
+    "nodemon": "^3.1.11"
+  }
+}
